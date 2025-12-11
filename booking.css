@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+#book_appointment {
+  padding: 40px 0;
+  background: #f8f9fa;
+}
+#book_appointment .container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+#book_appointment .book_appointment_wrapper {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+#book_appointment .book_appointment_wrapper .book_title {
+  text-align: center;
+}
+#book_appointment .book_appointment_wrapper .book_title h1 {
+  font-size: 28px;
+  color: rgb(30, 48, 112);
+  font-weight: 700;
+}
+#book_appointment .book_appointment_wrapper h2 {
+  font-size: 20px;
+  margin: 25px 0 10px;
+  color: #444;
+  font-weight: 600;
+}
+#book_appointment .book_appointment_wrapper form {
+  display: flex;
+  flex-direction: column;
+}
+#book_appointment .book_appointment_wrapper form label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #555;
+}
+#book_appointment .book_appointment_wrapper form input,
+#book_appointment .book_appointment_wrapper form textarea {
+  margin-bottom: 20px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+  font-size: 15px;
+}
+#book_appointment .book_appointment_wrapper form input:focus,
+#book_appointment .book_appointment_wrapper form textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+#book_appointment .book_appointment_wrapper form textarea {
+  resize: vertical;
+}
+#book_appointment .book_appointment_wrapper form input[type=file] {
+  padding: 8px;
+}
+#book_appointment .book_appointment_wrapper form button {
+  padding: 14px;
+  background: #1a5799;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+#book_appointment .book_appointment_wrapper form button:hover {
+  background: hsl(227, 58%, 28%);
+}
+#book_appointment .book_appointment_wrapper .doctor .doctor_title h2 {
+  text-align: center;
+}
+#book_appointment .book_appointment_wrapper .doctor .doctor-box {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+#book_appointment .book_appointment_wrapper .doctor .doctor-box .doctor-card {
+  background: #f1f1f1;
+  padding: 15px;
+  flex: 1;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+#book_appointment .book_appointment_wrapper .doctor .doctor-box .doctor-card img {
+  width: 100%;
+  height: 180px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-bottom: 10px;
+}
+#book_appointment .book_appointment_wrapper .doctor .doctor-box .doctor-card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+#book_appointment .book_appointment_wrapper .doctor .doctor-box .doctor-card p {
+  font-size: 14px;
+  color: #555;
+}
+#book_appointment .book_appointment_wrapper .doctor .doctor-box .doctor-card:hover {
+  background: #e7f1ff;
+  border-color: #007bff;
+}
+#book_appointment .book_appointment_wrapper .doctor .doctor-box .doctor-card.active {
+  background: #dcecff;
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+}
+#book_appointment .book_appointment_wrapper .treatment .treatment_title h2 {
+  text-align: center;
+}
+#book_appointment .book_appointment_wrapper .treatment .treat-wrapper {
+  overflow: hidden;
+  margin: 30px 0;
+  background: linear-gradient(135deg, #eef3ff, #f9fbff);
+  padding: 20px 0;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+#book_appointment .book_appointment_wrapper .treatment .treat-wrapper .slider-track {
+  display: flex;
+  gap: 25px;
+  white-space: nowrap;
+  animation: smoothSlide 35s linear infinite;
+}
+#book_appointment .book_appointment_wrapper .treatment .treat-wrapper .slider-track.reverse {
+  animation-direction: reverse;
+}
+#book_appointment .book_appointment_wrapper .treatment .treat-wrapper .slider-track .treatment-card {
+  background: rgba(255, 255, 255, 0.85);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  color: #333;
+}
+#book_appointment .book_appointment_wrapper .treatment .treat-wrapper .slider-track .treatment-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  background: #ffffff;
+}
+@keyframes smoothSlide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media (max-width: 768px) {
+  #book_appointment .doctor-box {
+    flex-direction: column;
+  }
+  #book_appointment .doctor-card img {
+    height: 150px;
+  }
+  #book_appointment h1 {
+    font-size: 26px;
+  }
+}/*# sourceMappingURL=booking.css.map */

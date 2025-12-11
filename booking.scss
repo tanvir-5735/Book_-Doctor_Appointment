@@ -1,0 +1,232 @@
+// =======================
+//    Global Styles
+// =======================
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+#book_appointment {
+    padding: 40px 0;
+    background: #f8f9fa;
+
+    .container {
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .book_appointment_wrapper {
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+        .book_title {
+            text-align: center;
+
+            h1 {
+                font-size: 28px;
+                color: rgba(30, 48, 112, 1);
+                font-weight: 700;
+            }
+        }
+
+        h2 {
+            font-size: 20px;
+            margin: 25px 0 10px;
+            color: #444;
+            font-weight: 600;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+
+            label {
+                margin-bottom: 6px;
+                font-weight: 600;
+                color: #555;
+            }
+
+            input,
+            textarea {
+                margin-bottom: 20px;
+                padding: 12px 15px;
+                border-radius: 8px;
+                border: 1px solid #ccc;
+                outline: none;
+                transition: 0.3s;
+                font-size: 15px;
+
+                &:focus {
+                    border-color: #007bff;
+                    box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+                }
+            }
+
+            textarea {
+                resize: vertical;
+            }
+
+            input[type="file"] {
+                padding: 8px;
+            }
+
+            // Submit Button
+            button {
+                padding: 14px;
+                background: #1a5799;
+                color: #fff;
+                border: none;
+                border-radius: 8px;
+                font-size: 17px;
+                cursor: pointer;
+                font-weight: 600;
+                transition: 0.3s;
+
+                &:hover {
+                    background: hsla(227, 58%, 28%, 1);
+                }
+            }
+        }
+
+        // =======================
+        //      Doctor Cards
+        // =======================
+        .doctor {
+            .doctor_title {
+                h2 {
+                    text-align: center;
+                }
+            }
+
+            .doctor-box {
+                display: flex;
+                gap: 20px;
+                margin: 20px 0;
+
+                .doctor-card {
+                    background: #f1f1f1;
+                    padding: 15px;
+                    flex: 1;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    text-align: center;
+                    transition: 0.3s;
+                    border: 2px solid transparent;
+
+                    img {
+                        width: 100%;
+                        height: 180px;
+                        object-fit: contain;
+                        margin-bottom: 10px;
+                    }
+
+                    h3 {
+                        font-size: 16px;
+                        margin-bottom: 5px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                        color: #555;
+                    }
+
+                    &:hover {
+                        background: #e7f1ff;
+                        border-color: #007bff;
+                    }
+
+                    &.active {
+                        background: #dcecff;
+                        border-color: #007bff;
+                        box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+                    }
+                }
+            }
+
+        }
+
+        // =======================
+        //   Treatment Slider
+        // =======================
+        .treatment {
+            .treatment_title {
+                h2 {
+                    text-align: center;
+                }
+            }
+
+            .treat-wrapper {
+                overflow: hidden;
+                margin: 30px 0;
+                background: linear-gradient(135deg, #eef3ff, #f9fbff);
+                padding: 20px 0;
+                border-radius: 16px;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+                .slider-track {
+                    display: flex;
+                    gap: 25px;
+                    white-space: nowrap;
+                    animation: smoothSlide 35s linear infinite; // slower + smoother
+
+                    &.reverse {
+                        animation-direction: reverse;
+                    }
+
+                    .treatment-card {
+                        background: rgba(255, 255, 255, 0.85);
+                        backdrop-filter: blur(6px);
+                        padding: 14px 28px;
+                        border-radius: 14px;
+                        font-size: 16px;
+                        font-weight: 600;
+                        white-space: nowrap;
+                        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+                        transition: 0.3s;
+                        color: #333;
+
+                        &:hover {
+                            transform: translateY(-3px);
+                            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                            background: #ffffff;
+                        }
+                    }
+                }
+            }
+        }
+
+        @keyframes smoothSlide {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+    }
+}
+
+// =======================
+//    Responsive Styles
+// =======================
+@media (max-width: 768px) {
+    #book_appointment {
+        .doctor-box {
+            flex-direction: column;
+        }
+
+        .doctor-card img {
+            height: 150px;
+        }
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+}

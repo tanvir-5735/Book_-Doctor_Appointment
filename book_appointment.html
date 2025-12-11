@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment</title>
+
+    <!-- CSS Files -->
+      
+    <link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+    <section id="book_appointment">
+        <div class="container">
+            <div class="book_appointment_wrapper">
+
+                <div class="book_title"><h1>Book Doctor Appointment</h1></div>
+
+                <form action="" method="POST" enctype="multipart/form-data">
+
+                    <!-- Patient Form -->
+                    <h2>Patient Information</h2>
+
+                    <label for="full_name">Full Name</label>
+                    <input type="text" id="full_name" name="full_name" placeholder="Enter Full Name" required>
+
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" placeholder="Enter Age" min="0" max="120" required>
+
+                    <label for="location">Location</label>
+                    <input type="text" id="location" name="location" placeholder="City, Country" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Email Address" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter Phone Number" required>
+
+                    <label for="appointment_date">Appointment Date</label>
+                    <input type="date" id="appointment_date" name="appointment_date" required>
+
+                    <label for="appointment_time">Appointment Time</label>
+                    <input type="time" id="appointment_time" name="appointment_time" required>
+
+
+                    <!-- Patient Previous Records -->
+                    <h2>Previous Medical Records</h2>
+
+                    <label for="previous_notes">Previous Treatment Notes</label>
+                    <textarea id="previous_notes" name="previous_notes" rows="4"
+                        placeholder="Describe previous treatment, diagnosis, or medication"></textarea>
+
+                    <label for="previous_files">Upload Previous Reports (PDF / Images)</label>
+                    <input type="file" id="previous_files" name="previous_files[]" multiple
+                        accept=".pdf, .jpg, .jpeg, .png">
+
+                    <label for="symptoms">Symptoms</label>
+                    <textarea id="symptoms" name="symptoms" rows="3" placeholder="Describe your Symptoms"></textarea>
+
+
+                    <!-- Doctor Selection -->
+                    <div class="doctor">
+                        <div class="doctor_title">
+                            <h2>Select Doctor</h2>
+                        </div>
+
+                        <div class="doctor-box">
+                            <div class="doctor-card" onclick="selectDoctor(this,'Dr. Hossam Eldin Mohamed')">
+                                <img src="doctor1.png" alt="Doctor 1">
+                                <h3>Dr. Hossam Eldin Mohamed</h3>
+                                <p>Physical Medicine & Rehabilitation · Pain Management</p>
+                            </div>
+
+                            <div class="doctor-card" onclick="selectDoctor(this,'Dr. Salah Eldin Mohamed')">
+                                <img src="doctor2.png" alt="Doctor 2">
+                                <h3>Dr. Salah Eldin Mohamed</h3>
+                                <p>Physical Medicine & Rehabilitation · Pain Management</p>
+                            </div>
+                        </div>
+
+                        <label for="selectedDoctor">Selected Doctor</label>
+                        <input type="text" id="selectedDoctor" name="selected_doctor"
+                            placeholder="Select a Doctor Above" readonly>
+
+                    </div>
+
+
+                    <div class="treatment">
+                        <div class="treatment_title">
+                            <h2>Treatments We Treat</h2>
+                        </div>
+
+                        <!-- Treatments Slider 1 -->
+                        <div class="treat-wrapper">
+                            <div class="slider-track">
+                                <div class="treatment-card">Joint Viscosupplementation</div>
+                                <div class="treatment-card">Cervical/Thoracic/Lumbar Medial Branch Block (MBB)</div>
+                                <div class="treatment-card">Epidural Steroid Injection</div>
+                                <div class="treatment-card">Facet Joint Injection</div>
+                                <div class="treatment-card">Varicose Vein Treatment</div>
+                                <div class="treatment-card">Joint Injection</div>
+                                <div class="treatment-card">Kyphoplasty</div>
+                                <div class="treatment-card">Genicular Nerve Block</div>
+                            </div>
+                        </div>
+
+                        <!-- Treatments Slider 2 -->
+                        <div class="treat-wrapper">
+                            <div class="slider-track reverse">
+                                <div class="treatment-card">Endoscopic Rhizotomy</div>
+                                <div class="treatment-card">Radiofrequency Ablation</div>
+                                <div class="treatment-card">Peripheral Nerve Stimulation</div>
+                                <div class="treatment-card">Sacroiliac Joint Injection</div>
+                                <div class="treatment-card">Endoscopic Discectomy</div>
+                                <div class="treatment-card">Trigger Point Injection</div>
+                                <div class="treatment-card">Spinal Cord Stimulator Trial</div>
+                                <div class="treatment-card">Platelet Rich Plasma (PRP)</div>
+                                <div class="treatment-card">Stem Cell Therapy</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit">Submit Appointment</button>
+
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
